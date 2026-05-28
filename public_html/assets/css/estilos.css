@@ -1,0 +1,332 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+body {
+    background-color: #010101;
+    font-family: "Helvetica LT Pro", sans-serif;
+}
+
+img {
+    width: 100%;
+    height: 80vh;
+    object-fit: cover;
+}
+
+img.logo {
+    width: 150px;
+    height: auto;
+}
+
+header {
+    background-color: #010101;
+    color: white;
+    padding: 20px;
+}
+
+.veryescuchar a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    border-radius: 10px;
+    padding: 0.5rem 1rem;
+    border: solid 2px white;
+}
+
+img.flecha {
+    width: 20px;
+    height: auto;
+    display: inline-block;
+}
+
+img.info-icon {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+.streamings {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin-top: 1rem;
+}
+
+.streamings img {
+    width: 20px;
+    height: auto;
+    display: inline-block;
+}
+
+.slidesharry h5 {
+    color: #FFF;
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: normal;
+}
+
+.menuinfoharry {
+    padding: 15px 80px;
+    border: 1px solid #CDB758;
+    background: #000;
+}
+
+.menuinfoharry button {
+    color: #FFF;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.redesharry img {
+    width: 30px;
+    height: auto;
+}
+
+#collapseAbout h2 {
+    color: #FFF;
+    text-align: center;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.offcanvas-wide {
+    width: 1000px;
+    max-width: 100%;
+}
+
+.offcanvas .offcanvas-body {
+    max-height: 80vh;
+    overflow-y: auto;
+}
+
+#collapseAbout p {
+    color: #D3B1CE;
+    text-align: center;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+#collapseKissco h2 {
+    color: #000;
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+#collapseDiscography a {
+    color: #000;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+
+.concierto {
+    max-width: 1200px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.concierto .row {
+    background-color: #121212;
+}
+
+.concierto p {
+    color: #FFF;
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 0;
+}
+
+.where-location {
+    color: #9db8ff;
+    text-decoration: none;
+}
+
+.where-location:hover {
+    color: #ffffff;
+}
+
+.date-collapses .card {
+    background-color: #1d1d1d;
+    color: #fff;
+}
+
+h2.wwan {
+    text-align: center;
+    color: #FFF;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-bottom: 2rem;
+}
+
+.menusectores button {
+    color: #6785C0;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.sectors {
+    border-radius: 14px;
+    border: 1px solid #FFF;
+    background: transparent;
+    display: inline-flex;
+    padding: 5px 14px;
+    align-items: center;
+    gap: 2px;
+    color: #FFF;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-transform: uppercase;
+}
+
+#sectors h3 {
+    color: #FFF;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+#sectors p {
+    color: #D3B1CE;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-bottom: 1rem;
+}
+
+button.buy {
+    display: inline-flex;
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background: #1E1E1E;
+    color: #FFF;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    border: none;
+}
+
+button.buy:hover {
+    background: #000000;
+}
+
+h3.together {
+    color: #000;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-align: center;
+}
+
+.modal-content {
+    background-color: #1a1a1a !important;
+    border: 1px solid #333;
+    padding: 10px 20px;
+}
+
+.header-modal {
+    border-bottom: 1px solid #333;
+}
+
+.titulo-modal {
+    color: #CDB758;
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.cuerpo-modal .form-label {
+    color: #FFF;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+}
+
+.cuerpo-modal .form-control,
+.cuerpo-modal .form-select {
+    background-color: #262626;
+    border: 1px solid #444;
+    color: #FFF;
+    padding: 10px 12px;
+}
+
+.cuerpo-modal .form-control::placeholder {
+    color: #888;
+}
+
+.cuerpo-modal .form-control:focus,
+.cuerpo-modal .form-select:focus {
+    background-color: #262626;
+    border-color: #CDB758;
+    color: #FFF;
+    box-shadow: 0 0 0 0.2rem rgba(205, 183, 88, 0.25);
+}
+
+.cuerpo-modal .form-select option {
+    background-color: #262626;
+    color: #FFF;
+}
+
+.footer-modal {
+    border-top: 1px solid #333;
+    gap: 10px;
+}
+
+.footer-modal .btn-secondary {
+    background-color: #424242;
+    border: 1px solid #555;
+    color: #FFF;
+    font-weight: 500;
+}
+
+.footer-modal .btn-secondary:hover {
+    background-color: #555;
+}
+
+.footer-modal .btn-primary {
+    background-color: #8B5CF6;
+    border: 1px solid #8B5CF6;
+    color: #FFF;
+    font-weight: 600;
+}
+
+.footer-modal .btn-primary:hover {
+    background-color: #7C3AED;
+    border-color: #7C3AED;
+}
+
+.img-footer img {
+    width: 30px;
+    height: auto;
+}
+
